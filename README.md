@@ -124,10 +124,9 @@ docs/04-test-cases.xlsx    те же кейсы в таблице
 docs/05-traceability.md    матрица покрытия
 docs/06-bug-reports.md     баг-репорты
 docs/07-report.md          отчёт: статистика, метрики, вывод
-docs/study-guide.docx      учебный конспект по теме тестирования
 screenshots/               7 скриншотов с описанием каждого
 api/openapi.json           спецификация API
 api/metrics-api.csv        замеры скорости
 tests/ApiTests/            автотесты на C#
-tools/                     генераторы таблицы и документа
+tools/                     генератор таблицы тест-кейсов
 ```
