@@ -1,33 +1,15 @@
 # Скриншоты
 
-Сюда кладём скриншоты, на которые ссылаются баг-репорты и отчёт. Имена файлов — как в списке ниже, формат PNG.
-
-## Обязательные
-
-| Файл | Что должно быть видно | Как снять |
+| Файл | Что показывает | К какому пункту задания |
 |---|---|---|
-| `01-token-localstorage.png` | DevTools → Application → Local Storage → ключ `token` со значением | Открыть сайт, войти, F12, вкладка Application, слева Local Storage → https://practice.expandtesting.com |
-| `02-token-login-response.png` | Ответ `POST /users/login` с полем `token` | F12 → Network → ввести email и пароль → выбрать запрос `login` → вкладка Response или Preview |
-| `03-notes-list.png` | Список заметок целиком: счётчик, фильтры, карточки | Главный экран после входа |
-| `04-bug1-time.png` | Карточка заметки с датой и временем | Крупно, чтобы читалась строка «November 27, 2026 at 10:25:31» |
-| `05-bug1-clock.png` | Часы Windows и время на карточке в одном кадре | Скриншот всего экрана, не окна: тогда видно и время в трее, и карточку |
-| `06-bug3-counter.png` | Строка «You have 0/1 notes completed in the all categories» | Крупно, под фильтрами |
-| `07-tests-run.png` | Успешный прогон автотестов | В PowerShell: `cd C:\Users\ellst\Desktop\TestingKT9`, затем `dotnet test tests\ApiTests\ApiTests.csproj` |
+| `01-token-localstorage.png` | токен из 64 символов в `localStorage` после входа | п.1 — токен за авторизацию |
+| `02-token-login-response.png` | ответ `POST /users/login` с полем `token` | п.1 — токен за авторизацию |
+| `03-notes-list.png` | список заметок: счётчик, фильтры, карточки | п.2 — функциональность |
+| `04-bug1-time.png` | время создания на двух карточках: 11:24:32 и 10:25:31 | BUG-1 |
+| `05-bug1-clock.png` | то же время и часы Windows 14:29 в одном кадре | BUG-1 |
+| `06-bug3-counter.png` | «You have 0/2 notes completed in the all categories» | BUG-3 |
+| `07-tests-run.png` | прогон автотестов: 30 из 30, 18,8 секунды | п.3 — автотесты |
 
-## Желательные
+Кадры 04, 05 и 06 вырезаны из полного снимка экрана, чтобы дефект было видно без лишнего фона.
 
-| Файл | Что должно быть видно | Как снять |
-|---|---|---|
-| `08-swagger.png` | Страница документации API со списком эндпоинтов | https://practice.expandtesting.com/notes/api/api-docs/ |
-| `09-profile.png` | Экран профиля с вкладками и полями | Ссылка Profile в шапке |
-| `10-register-success.png` | Сообщение «User account created successfully» | Зарегистрировать новый аккаунт |
-| `11-validation-error.png` | Красные сообщения «Title is required» и «Description is required» | Нажать + Add Note, сразу нажать Create |
-
-## Как делать
-
-1. Windows: `Win + Shift + S`, выделить область, затем сохранить.
-2. Или `Alt + PrtScr` — копирует активное окно, вставить в Paint и сохранить.
-3. Для кадра с часами (файл 05) нужен скриншот всего экрана, иначе время в трее не попадёт.
-4. Класть файлы прямо в эту папку `C:\Users\ellst\Desktop\TestingKT9\screenshots`.
-
-Когда файлы появятся — сообщи, я вставлю ссылки на них в баг-репорты и README.
+Подробное описание каждого файла — в [отчёте, раздел 9](../docs/07-report.md).
